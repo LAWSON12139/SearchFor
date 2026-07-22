@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>风格雷达 · Style Scout</title>
+  <meta name="description" content="Style Scout 是一款本地优先的视觉研究工具：理解短语、匹配艺术谱系，并通过获授权的 Pinterest API 定位灵感来源。">
+  <meta property="og:title" content="风格雷达 · Style Scout">
+  <meta property="og:description" content="给一个短语，展开它的视觉可能。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="og.png">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="Style Scout 首页">
+      <span class="brand-mark">S</span>
+      <span><strong>风格雷达</strong><small>STYLE SCOUT</small></span>
+    </a>
+    <nav aria-label="主导航">
+      <a href="#how">工作方式</a>
+      <a href="#data">数据边界</a>
+      <a href="privacy/">隐私政策</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">LOCAL AI · VISUAL RESEARCH · SOURCE FIRST</p>
+        <h1>给一个短语，<br><span>展开它的视觉可能。</span></h1>
+        <p class="hero-en">One phrase. Many visual worlds.</p>
+        <p class="lede">Style Scout 是由 STYLE 运营的本地视觉灵感工具。它把一个主题扩展为多个艺术风格方向，并在获得授权后，通过 Pinterest API 定位相关视觉参考。</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#how">了解工作方式</a>
+          <a class="button secondary" href="privacy/">查看隐私政策</a>
+        </div>
+      </div>
+      <div class="visual-map" aria-label="短语延展为多个艺术方向的示意图">
+        <span class="axis axis-a"></span><span class="axis axis-b"></span>
+        <div class="seed"><small>PHRASE</small><strong>航天</strong></div>
+        <div class="node node-a">构成主义<small>CONSTRUCTIVISM</small></div>
+        <div class="node node-b">未来主义<small>FUTURISM</small></div>
+        <div class="node node-c">超现实主义<small>SURREALISM</small></div>
+        <div class="node node-d">巴洛克<small>BAROQUE</small></div>
+      </div>
+    </section>
+
+    <section id="how" class="section process">
+      <div class="section-heading"><p class="eyebrow">HOW IT WORKS</p><h2>从语义到风格，再到来源。</h2></div>
+      <div class="step-grid">
+        <article class="step-card"><span>01</span><h3>理解短语</h3><small>Interpret the phrase</small><p>本地 AI 模型理解中文或英文主题，扩展其中的情绪、意象与视觉语义。</p></article>
+        <article class="step-card"><span>02</span><h3>匹配艺术谱系</h3><small>Map artistic lineages</small><p>从经整理的艺术流派与视觉方法中，选择多个有依据、可解释的风格方向。</p></article>
+        <article class="step-card"><span>03</span><h3>定位灵感来源</h3><small>Find visual references</small><p>在获得授权后读取相关 Pin 元数据，展示缩略图、来源，并始终链接回原始 Pin。</p></article>
+      </div>
+    </section>
+
+    <section id="data" class="section data-section">
+      <div class="section-heading inverse"><p class="eyebrow">DATA BOUNDARIES</p><h2>只取完成视觉研究所需的数据。</h2></div>
+      <div class="data-grid">
+        <article><b>读取</b><p>与搜索词相关的 Pin 标题、描述、图片缩略图、来源链接及必要的公开归属信息。</p></article>
+        <article><b>本机保存</b><p>授权 Token 仅保存在应用所有者的电脑中，不发送到网页前端，不写入公开代码。</p></article>
+        <article><b>不会做</b><p>不收集 Pinterest 密码，不出售数据，不批量下载内容，不代表用户创建或发布 Pin。</p></article>
+        <article><b>尊重来源</b><p>每张缩略图链接回原始 Pin；著作权与使用许可需要在原始来源核对。</p></article>
+      </div>
+    </section>
+
+    <section class="section api-note">
+      <p class="eyebrow">PINTEREST API USE</p>
+      <div><h2>为灵感发现而设计，<br>不是内容复制工具。</h2><p>当前版本面向应用所有者的个人视觉研究。API 访问仅用于关键词搜索与只读展示；如果未来扩大受众或用途，我们会在变更发生前更新隐私政策与授权范围。</p></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="brand footer-brand"><span class="brand-mark">S</span><span><strong>风格雷达</strong><small>STYLE SCOUT</small></span></div>
+    <p>Operated by STYLE · Local-first visual research</p>
+    <a href="privacy/">Privacy Policy / 隐私政策</a>
+  </footer>
+</body>
+</html>
